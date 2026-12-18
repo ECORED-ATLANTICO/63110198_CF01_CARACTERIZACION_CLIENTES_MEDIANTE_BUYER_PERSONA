@@ -159,7 +159,7 @@
             .col-lg-10
               h5 Ejemplo aplicado
               p Una empresa dedicada a la comercialización de equipos para cafeterías participó en una feria empresarial con el propósito de identificar nuevos clientes potenciales. Antes del evento definió qué información necesitaba recopilar: tipo de establecimiento, capacidad de producción, interés en nuevos equipos y principales necesidades operativas.
-              p.mb-0 Gracias a esta planificación obtuvo información homogénea de todos los visitantes, facilitando posteriormente la organización de los datos y la construcción de perfiles comerciales para el equipo de ventas. 
+              p.mb-0 Gracias a esta planificación, obtuvo información homogénea de todos los visitantes, facilitando posteriormente la organización de los datos y la construcción de perfiles comerciales para el equipo de ventas. 
 
     separador
     #t_5_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")

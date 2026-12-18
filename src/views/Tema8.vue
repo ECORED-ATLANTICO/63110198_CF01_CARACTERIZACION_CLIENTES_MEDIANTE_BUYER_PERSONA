@@ -25,7 +25,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema8/2.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El mercado objetivo corresponde al grupo de clientes potenciales que una organización selecciona para orientar sus acciones comerciales, considerando las características identificadas durante el proceso de segmentación, esta selección permite concentrar los esfuerzos organizacionales en consumidores que presentan mayor afinidad con la oferta de productos o servicios. 
+        p.mb-0 El mercado objetivo corresponde al grupo de clientes potenciales que una organización selecciona para orientar sus acciones comerciales, considerando las características identificadas durante el proceso de segmentación. Esta selección permite concentrar los esfuerzos organizacionales en consumidores que presentan mayor afinidad con la oferta de productos o servicios. 
 
     .row.justify-content-center
       .col-xl-10
@@ -47,7 +47,7 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema8/3.png", alt="" data-aos="zoom-in-down")
       .col-lg-7
-        p Los tipos de mercado representan diferentes formas de organizar los consumidores según características comunes relevantes para el análisis comercial. Su comprensión permite reconocer que no todos los mercados presentan las mismas condiciones y que las organizaciones deben adaptar sus procesos de identificación de clientes potenciales de acuerdo con las particularidades de cada contexto.  
+        p Los tipos de mercado representan diferentes formas de organizar a los consumidores según características comunes relevantes para el análisis comercial. Su comprensión permite reconocer que no todos los mercados presentan las mismas condiciones y que las organizaciones deben adaptar sus procesos de identificación de clientes potenciales de acuerdo con las particularidades de cada contexto.  
         .bg-secundario-s10.p-4.rounded-4.py-3
           p.mb-0 El reconocimiento de los diferentes tipos de mercado fortalece el análisis comercial porque facilita comprender las características generales de los grupos de consumidores y favorece la selección del mercado objetivo. Este conocimiento constituye un apoyo para la planificación de estrategias comerciales coherentes con las condiciones del entorno. 
 
@@ -110,7 +110,7 @@
                 img.imgw-155.mb-4.mb-lg-0(src="@/assets/curso/tema7/9.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 En contexto
-              p Una empresa dedicada a la comercialización de alimentos saludables participaba en el mercado de productos alimenticios en general. Después de analizar las características de sus consumidores identificó un grupo conformado por personas interesadas en alimentación natural, productos sin azúcar y estilos de vida saludables. 
+              p Una empresa dedicada a la comercialización de alimentos saludables participaba en el mercado de productos alimenticios en general. Después de analizar las características de sus consumidores, identificó un grupo conformado por personas interesadas en alimentación natural, productos sin azúcar y estilos de vida saludables. 
               p.mb-0 Este grupo representó un nicho de mercado claramente diferenciado, permitiendo desarrollar una oferta comercial más especializada y una comunicación ajustada a sus intereses.  
 
     .row.justify-content-center

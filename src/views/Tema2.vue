@@ -90,7 +90,7 @@
                 img.imgw-145.mb-4.mb-lg-0(src="@/assets/curso/tema10/6.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 Ejemplo aplicado
-              p.mb-0 Una empresa especializada en servicios de capacitación para organizaciones deseaba ampliar su base de clientes. Después de revisar la información de quienes habían contratado sus servicios durante los últimos años, encontró que la mayoría correspondía a empresas con procesos permanentes de formación, equipos de trabajo superiores a cincuenta colaboradores y responsables de talento humano interesados en fortalecer competencias laborales. Con base en este análisis redefinió sus acciones comerciales y mejoró significativamente la efectividad de las campañas dirigidas a nuevos prospectos.
+              p.mb-0 Una empresa especializada en servicios de capacitación para organizaciones deseaba ampliar su base de clientes. Después de revisar la información de quienes habían contratado sus servicios durante los últimos años, encontró que la mayoría correspondía a empresas con procesos permanentes de formación, equipos de trabajo superiores a cincuenta colaboradores y responsables de talento humano interesados en fortalecer competencias laborales. Con base en este análisis, redefinió sus acciones comerciales y mejoró significativamente la efectividad de las campañas dirigidas a nuevos prospectos.
 
     separador
     #t_2_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -202,7 +202,7 @@
                 img.imgw-145.mb-4.mb-lg-0(src="@/assets/curso/tema10/6.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 Ejemplo aplicado
-              p Una organización especializada en la venta de instrumentos musicales deseaba ampliar su base de clientes. Después de analizar la información recopilada durante eventos y ferias comerciales identificó que una parte importante de los visitantes mostraba interés por la producción musical digital y el aprendizaje autodidacta. 
+              p Una organización especializada en la venta de instrumentos musicales deseaba ampliar su base de clientes. Después de analizar la información recopilada durante eventos y ferias comerciales, identificó que una parte importante de los visitantes mostraba interés por la producción musical digital y el aprendizaje autodidacta. 
               p.mb-0 La empresa reorganizó su oferta, incorporó nuevos productos y desarrolló contenidos dirigidos a estos intereses. Como resultado, logró atraer nuevos clientes potenciales y fortalecer su posicionamiento en este segmento del mercado. 
 
     .fullwidth-bg.fullwidth-bg--3
@@ -223,7 +223,7 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema2/8.png", alt="" data-aos="zoom-in-down")
       .col-lg-9
-        p El comportamiento de compra corresponde al conjunto de acciones y decisiones que realiza un cliente potencial antes, durante y después de adquirir un producto o servicio, comprender este comportamiento permite identificar cómo interactúan las necesidades, motivaciones, intereses y demás características del consumidor para orientar las estrategias comerciales hacia públicos con mayor probabilidad de conversión. 
+        p El comportamiento de compra corresponde al conjunto de acciones y decisiones que realiza un cliente potencial antes, durante y después de adquirir un producto o servicio. Comprender este comportamiento permite identificar cómo interactúan las necesidades, motivaciones, intereses y demás características del consumidor para orientar las estrategias comerciales hacia públicos con mayor probabilidad de conversión. 
         .bg-secundario-s10.p-4.rounded-4.mb-3.py-3
           p.mb-0 El estudio del comportamiento de compra constituye un insumo fundamental para los procesos de segmentación y perfilamiento comercial. Cuando las organizaciones comprenden cómo actúan sus clientes potenciales frente a diferentes situaciones de compra, pueden fortalecer sus estrategias comerciales, optimizar la prospectación y establecer relaciones más efectivas con los consumidores. 
 
@@ -237,7 +237,7 @@
                 img.imgw-155.mb-4.mb-lg-0(src="@/assets/curso/tema7/9.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 En contexto
-              p.mb-0 Una empresa dedicada a la comercialización de electrodomésticos observó que muchos clientes consultaban previamente reseñas, comparaban precios y analizaban características técnicas antes de realizar una compra. A partir de este comportamiento fortaleció la información disponible en su sitio web, incorporó comparativos de productos y mejoró los canales de atención virtual, facilitando el proceso de decisión del consumidor. 
+              p.mb-0 Una empresa dedicada a la comercialización de electrodomésticos observó que muchos clientes consultaban previamente reseñas, comparaban precios y analizaban características técnicas antes de realizar una compra. A partir de este comportamiento, fortaleció la información disponible en su sitio web, incorporó comparativos de productos y mejoró los canales de atención virtual, facilitando el proceso de decisión del consumidor. 
 
     .row.justify-content-center.z-2.mb-5
       .col-xl-10

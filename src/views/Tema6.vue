@@ -164,7 +164,7 @@
                 img.imgw-155.mb-4.mb-lg-0(src="@/assets/curso/tema7/9.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 En contexto
-              p Una empresa dedicada a la comercialización de soluciones de iluminación industrial deseaba ampliar su presencia en el mercado nacional. Inicialmente dirigía sus esfuerzos comerciales a todo tipo de organizaciones, obteniendo resultados poco consistentes. Después de analizar la información disponible, estableció criterios relacionados con la actividad económica, el tamaño de la empresa y las necesidades identificadas durante las visitas comerciales.  
+              p Una empresa dedicada a la comercialización de soluciones de iluminación industrial deseaba ampliar su presencia en el mercado nacional. Inicialmente, dirigía sus esfuerzos comerciales a todo tipo de organizaciones, obteniendo resultados poco consistentes. Después de analizar la información disponible, estableció criterios relacionados con la actividad económica, el tamaño de la empresa y las necesidades identificadas durante las visitas comerciales.  
 
     .row.justify-content-center.mb-4
       .col-xl-10

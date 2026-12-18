@@ -148,7 +148,7 @@
                 img.imgw-145.mb-4.mb-lg-0(src="@/assets/curso/tema10/6.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 Ejemplo aplicado
-              p.mb-0 Una empresa dedicada a la comercialización de alimentos para mascotas observó que muchos clientes realizaban compras mensuales coincidiendo con las fechas de pago de salarios. A partir de esta información desarrolló campañas promocionales en esos periodos, ajustó la disponibilidad de inventario y fortaleció los canales digitales para facilitar la compra recurrente. Estas acciones permitieron incrementar la frecuencia de compra y mejorar la satisfacción de los consumidores. 
+              p.mb-0 Una empresa dedicada a la comercialización de alimentos para mascotas observó que muchos clientes realizaban compras mensuales coincidiendo con las fechas de pago de salarios. A partir de esta información, desarrolló campañas promocionales en esos periodos, ajustó la disponibilidad de inventario y fortaleció los canales digitales para facilitar la compra recurrente. Estas acciones permitieron incrementar la frecuencia de compra y mejorar la satisfacción de los consumidores. 
 
     separador
     #t_1_5.titulo-segundo.color-acento-contenido(data-aos="flip-up")
